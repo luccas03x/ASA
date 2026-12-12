@@ -38,7 +38,7 @@ O projeto teve três entregas: o aplicativo, uma **maquete do portão com Arduin
 - Font Awesome (ícones)
 - Arduino na maquete: servo-motor, módulo Bluetooth, leitor RFID, buzzer e LEDs
 
-A pasta `php/` guarda uma cópia das mesmas páginas com a extensão `.php`, mas sem código PHP dentro delas.
+A pasta `php/` guarda uma cópia das mesmas páginas com a extensão `.php`.
 
 ## 👤 Minha participação
 
