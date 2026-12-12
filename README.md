@@ -81,8 +81,3 @@ Olhando para este código alguns anos depois, eu mudaria:
 | Gabriel | Desenvolvedor |
 | Victoria | Desenvolvedora |
 | Deboráh | Analista de Mídias |
-
-## 📱 Redes sociais do projeto
-
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/empresa_asa/)
-[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/profile.php?id=100069575013947&locale=pt_BR)
