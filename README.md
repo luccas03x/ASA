@@ -55,18 +55,6 @@ Eu era o **Desenvolvedor de Aplicativo** da equipe e também fiz o site:
 - Integração do app com a maquete do portão feita em Arduino
 - Status do portão e acesso à câmera dentro do aplicativo
 
-## 💭 O que eu faria diferente hoje
-
-Olhando para este código alguns anos depois, eu mudaria:
-
-- **Erros básicos de HTML:** a página declara `charset="UTF-g"` (um erro de digitação) e a tag `<meta>` fica fora do `<head>`. Hoje eu começaria pelo esqueleto correto, com `<!DOCTYPE html>` e o `<title>` dentro do `<head>`.
-- **Bibliotecas misturadas:** o CSS é do Bootstrap 4, mas o JavaScript carregado é do Bootstrap 3, e o arquivo `assets/css/Footer-with-button-logo.css` nem existe no projeto. Hoje eu usaria CSS moderno (Flexbox/Grid) e só o que o site realmente precisa.
-- **Links quebrados:** os links do rodapé apontam para arquivos `.php` que não estão na mesma pasta das páginas `.html`, então eles não funcionam no site publicado.
-- **Código repetido:** o cabeçalho e o rodapé estão copiados em todas as páginas, e a versão antiga em `php/` ficou com os acentos quebrados por causa da codificação do arquivo. Hoje eu usaria o PHP justamente para isso: um único arquivo para o cabeçalho e o rodapé, chamado com `include` em todas as páginas.
-- **Responsividade:** o banner tem largura fixa de 1350px e estoura em telas pequenas. Hoje eu pensaria primeiro no celular (*mobile-first*), ainda mais num produto que é um aplicativo.
-- **HTML semântico e acessível:** trocar `<font>` e `<center>` por CSS, usar `<header>`, `<nav>` e `<main>`, e colocar `alt` em todas as imagens.
-- **Organização dos arquivos:** nomes sem espaços e sem acento, remoção de imagens que não são usadas e imagens otimizadas.
-
 ## 👥 Equipe
 
 | Integrante | Função |
